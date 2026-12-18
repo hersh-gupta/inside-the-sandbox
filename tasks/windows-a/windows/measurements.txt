@@ -1,0 +1,13 @@
+inches, width then height
+
+kitchen         70 x 41
+laundry room    36 x 41
+living room     94 x 53
+dining room     70 x 53
+stairs          36 x 47
+big bedroom     83 x 47
+small bedroom   47 x 47
+office          36 x 41
+bathroom        24 x 41
+
+sent to all three on 9/11

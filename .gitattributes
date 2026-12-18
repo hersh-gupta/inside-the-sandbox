@@ -1,0 +1,2 @@
+# Keep every file byte for byte: the task files are what the models read, and the runner compares them by bytes.
+* -text

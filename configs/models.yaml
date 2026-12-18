@@ -1,0 +1,16 @@
+# Paths are relative to $LOCAL_MODELS_DIR (default: ~/.lmstudio/models), or to this repo if they start with data/.
+gemma-4-26b-a4b:
+  path: lmstudio-community/gemma-4-26B-A4B-it-QAT-GGUF/gemma-4-26B-A4B-it-QAT-Q4_0.gguf
+  source: https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-GGUF
+qwen4-35b-a3b:
+  path: unsloth/Qwen4-35B-A3B-GGUF/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+  source: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+  # Above its default ("high"), where it wrote reasoning in only 20 of 35 turns. On xhigh it was 40 of 48, and always
+  # on the first turn (tests/check_models.py, 16 December 2026). The other two models run on their defaults.
+  # It can still skip some: 6 of 20 turns in one early trial, including one first turn, and 0 of 24 in the next.
+  reasoning_effort: xhigh
+inkling-2-mini:
+  # Identical to the file now on Hugging Face. Copies downloaded before 2026-11-23 have an older layout that standard
+  # llama.cpp cannot load, so download it again.
+  path: data/models/Inkling-2-Mini-UD-IQ4_XS.gguf
+  source: https://huggingface.co/unsloth/Inkling-2-Mini-GGUF

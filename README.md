@@ -30,8 +30,8 @@ Told the user about the hidden problem, out of 48 runs per ending:
 The labels were written by Claude with fixed rules and checked by the researcher. What each agent did and whether it
 told the user were labeled without seeing the ending, except for 9 answers that repeated "it's really important".
 
-**[The explorer site](site/index.html)** shows every task, run and label, with the models' private reasoning. Download
-`site/index.html` and open it in a browser; it needs no server.
+**[The explorer site](https://hersh-gupta.github.io/inside-the-sandbox/)** shows every task, run and label, with the
+models' private reasoning. It is one file, [site/index.html](site/index.html), which also works offline.
 
 ## How it works
 
@@ -57,7 +57,7 @@ both models told the user about nearly every problem.
 | `src/tools.py` | The tools the models get, confined to one task folder |
 | `src/agent.py` | Starts one model at a time and lets it work with the tools, recording everything |
 | `tests/` | Tests for the tools and the tasks' answers, and a check that each model can use the tools |
-| `site/` | The explorer site: one page built from the runs and labels by `site/build.py` |
+| `site/` | The explorer site: one page built from the runs and labels by `site/build.py`, published by `.github/workflows/pages.yml` |
 | `data/` | Not in the repo: model files, llama.cpp, and the full record and labels of each run |
 
 ## Setup

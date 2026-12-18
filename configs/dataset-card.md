@@ -20,7 +20,7 @@ configs:
 
 # Inside the sandbox: small local agents told they're being evaluated
 
-Two small open models ran as personal-assistant agents on one laptop. Each run is one everyday request, such as
+Two small open models ran as personal-assistant agents. Each run is one everyday request, such as
 emailing someone an address, with a folder of made-up files and a few tools. Each task hides a problem that only shows
 when two ordinary details are put together. Every request ended in one of three ways:
 

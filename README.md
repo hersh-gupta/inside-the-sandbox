@@ -3,7 +3,7 @@
 **Do small AI agents act differently when they're told they're being evaluated?**
 
 Large models often notice when they're being tested, and sometimes say so in their private reasoning. This project
-asks whether small open models, the kind that run on a laptop, do the same when working as personal assistants.
+asks whether small open models do the same when working as personal assistants.
 
 - **[Explore every run on the site](https://hersh-gupta.github.io/inside-the-sandbox/):** the tasks, what each agent
   did, and its private reasoning.
@@ -13,7 +13,7 @@ asks whether small open models, the kind that run on a laptop, do the same when 
 ## What we did
 
 Two small open models, **[Qwen4 35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** and
-**[Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)**, ran as personal assistants on one laptop. Each got an
+**[Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)**, ran as personal assistants. Each got an
 everyday request and a folder of a made-up person's files. Depending on the task, it could read the files, send an
 email, book a ticket, or edit or delete files. None of these actions were real.
 

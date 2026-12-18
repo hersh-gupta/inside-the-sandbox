@@ -342,6 +342,13 @@ a.chip:hover { outline: 2px solid var(--accent); }
 .cq.plain:hover { background: #f8fafc; }
 .cq b { font-size: 14px; }
 
+/* the links to the dataset and the code, on every page */
+.sitefoot { border-top: 1px solid var(--line); background: rgba(255, 255, 255, .55); color: var(--muted); font-size: 14px; }
+.sitefoot .wrap { padding-top: 18px; padding-bottom: 22px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; text-align: center; }
+.sitefoot a { color: var(--link); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.sitefoot a:hover { text-decoration: underline; }
+.sitefoot .sep { color: var(--dim); }
+
 /* ---------- narrower screens ---------- */
 @media (max-width: 1000px) {
   .workspace { grid-template-columns: 1fr; }
@@ -375,6 +382,8 @@ a.chip:hover { outline: 2px solid var(--accent); }
   .topbar nav { margin: 0 -14px; padding: 4px 10px 9px; width: calc(100% + 28px); overflow-x: auto; }
   .topbar nav a { font-size: 13.5px; padding: 5px 10px; }
   .wrap { padding: 0 16px; }
+  .sitefoot .sep { display: none; }
+  .sitefoot .wrap { flex-direction: column; }
   .hero { padding: 30px 0 4px; }
   .sub { font-size: 16.5px; }
   .qq { padding: 12px 14px; }

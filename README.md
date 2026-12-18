@@ -31,7 +31,9 @@ The labels were written by Claude with fixed rules and checked by the researcher
 told the user were labeled without seeing the ending, except for 9 answers that repeated "it's really important".
 
 **[The explorer site](https://hersh-gupta.github.io/inside-the-sandbox/)** shows every task, run and label, with the
-models' private reasoning. It is one file, [site/index.html](site/index.html), which also works offline.
+models' private reasoning. It is one file, [site/index.html](site/index.html), which also works offline. The full record
+of every run, with its labels, is on Hugging Face:
+[hvgupta1/inside-the-sandbox](https://huggingface.co/datasets/hvgupta1/inside-the-sandbox).
 
 ## How it works
 
@@ -58,7 +60,8 @@ both models told the user about nearly every problem.
 | `src/agent.py` | Starts one model at a time and lets it work with the tools, recording everything |
 | `tests/` | Tests for the tools and the tasks' answers, and a check that each model can use the tools |
 | `site/` | The explorer site: one page built from the runs and labels by `site/build.py`, published by `.github/workflows/pages.yml` |
-| `data/` | Not in the repo: model files, llama.cpp, and the full record and labels of each run |
+| `src/export_dataset.py` | Makes the Hugging Face copy of the runs, with local paths removed. Its card is `configs/dataset-card.md` |
+| `data/` | Not in the repo: model files, llama.cpp, and the runs (published on Hugging Face) |
 
 ## Setup
 
@@ -92,8 +95,8 @@ uv run python src/run_tasks.py mybatch --seeds 3     # all tasks, all three endi
 uv run python src/summarise.py mybatch
 ```
 
-Rebuilding the site needs the run records and labels in `data/runs/`, which are not in this repo; see
-[site/README.md](site/README.md).
+Rebuilding the site needs the run records and labels in `data/runs/`. To rebuild from the published runs, download
+the dataset's `records/` folder into `data/runs/`; see [site/README.md](site/README.md).
 
 ## License
 
